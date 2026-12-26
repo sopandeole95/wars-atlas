@@ -31,6 +31,14 @@ Streamlit reruns the script on interaction. Session state remembers the selected
 
 A single site represents each conflict, including global wars. The era is assigned by start year using cutoffs of 500, 1500 and 1789 CE. Keep those conventions consistent when editing the CSV. Dates, principal parties and outcomes are abbreviated. The app lists selected references. A useful research step before public release is to verify each entry and record a source per row.
 
+## Engineering checks
+
+Run `python -m unittest -v` in the activated environment. The tests validate record identity, dates, era boundaries and map coordinates. Streamlit's test runner checks all continent and era combinations against the CSV, including empty results and selection changes. To check the browser component separately, click the Falklands marker and confirm the heading changes to Falklands War.
+
+## Storage and retrieval
+
+The collection is small and read-only. A versioned CSV keeps data changes reviewable alongside code and allows rollback to a known release. Each interaction reads the file and filters rows in memory. No model API calls or inference tokens are needed to browse the atlas. If latency becomes a concern, measure file loading and rendering separately. If multiple editors need concurrent updates, revisit storage and use stable IDs before adding relational tables.
+
 ## Portfolio note
 
 I built an interactive history atlas with Python, pandas and Streamlit. The most important data modeling choice was how to represent wars that spanned continents. Choosing one location made counting simple but left other theaters out of regional results. A future version could store locations in a separate table linked by conflict ID and count distinct conflicts.
