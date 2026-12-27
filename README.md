@@ -1,5 +1,7 @@
 # Wars Atlas
 
+**[Open the live Wars Atlas app](https://wars-atlas.streamlit.app/)**
+
 Explore 39 historical conflicts by continent and era. Choose a map marker or a title in the chronological index to jump to the full article on the same page. Each article covers the background, opening actions, turning points, settlement and aftermath, with conflict-specific references at the end.
 
 ## Run on Windows
