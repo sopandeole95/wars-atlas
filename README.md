@@ -1,6 +1,6 @@
 # Wars Atlas
 
-Explore a sample of 39 historical conflicts. The opening selection is the Jacobite rising of 1745.
+Explore 39 historical conflicts by continent and era. Choose a map marker or a title in the chronological index to jump to the full article on the same page. Each article covers the background, opening actions, turning points, settlement and aftermath, with conflict-specific references at the end.
 
 ## Run on Windows
 
@@ -23,17 +23,17 @@ py -3.12 -m venv .venv
 2. Open wars.csv and locate that same row. Latitude and longitude place the dot near Culloden. Negative years mean BCE.
 3. In app.py, find `matches = wars`. Each dropdown narrows the table. The map, count and list all use the same filtered rows.
 4. Change to Oceania and Ancient. The empty message describes a gap in this sample. It says nothing about whether conflicts happened there.
-5. Try adding one well-sourced row. Use a unique name, quote fields containing commas, save as UTF-8 and refresh. Check that the total increases and that the new entry appears under both filters.
+5. To add an entry, give it a unique name in `wars.csv` and use the identical name as a key in `stories.json`. Follow the existing article fields and include sources. Save both files as UTF-8 and run the tests.
 
 ## Design choices
 
 Streamlit reruns the script on interaction. Session state remembers the selected name. A small JavaScript component sends map clicks to Python. The map uses the [Natural Earth 1:110m land dataset](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson), stored locally under its [public domain terms](https://www.naturalearthdata.com/about/terms-of-use/).
 
-A single site represents each conflict, including global wars. The era is assigned by start year using cutoffs of 500, 1500 and 1789 CE. Keep those conventions consistent when editing the CSV. Dates, principal parties and outcomes are abbreviated. The app lists selected references. A useful research step before public release is to verify each entry and record a source per row.
+A single site represents each conflict, including global wars. The era is assigned by start year using cutoffs of 500, 1500 and 1789 CE. Keep those conventions consistent when editing the CSV. The articles synthesize selected events. Sources include museums, institutional histories, reference works and further reading. Dates and interpretations can differ across sources.
 
 ## Engineering checks
 
-Run `python -m unittest -v` in the activated environment. The tests validate record identity, dates, era boundaries and map coordinates. Streamlit's test runner checks all continent and era combinations against the CSV, including empty results and selection changes. To check the browser component separately, click the Falklands marker and confirm the heading changes to Falklands War.
+Run `python -m unittest -v` in the activated environment. The tests validate record identity, dates, era boundaries and map coordinates. Streamlit's test runner checks all filter combinations and opens every article to verify its text and reference links render. To check browser navigation, click the Falklands marker, confirm the page scrolls to Falklands War, then return to the map and choose a different title from the index.
 
 ## Storage and retrieval
 
@@ -42,4 +42,3 @@ The collection is small and read-only. A versioned CSV keeps data changes review
 ## Portfolio note
 
 I built an interactive history atlas with Python, pandas and Streamlit. The most important data modeling choice was how to represent wars that spanned continents. Choosing one location made counting simple but left other theaters out of regional results. A future version could store locations in a separate table linked by conflict ID and count distinct conflicts.
-

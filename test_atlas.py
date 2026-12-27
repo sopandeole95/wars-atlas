@@ -1,5 +1,8 @@
 """Run from the repository root with python -m unittest -v."""
+import json
 import unittest
+from html import escape
+from pathlib import Path
 
 import pandas as pd
 from streamlit.testing.v1 import AppTest
@@ -25,6 +28,27 @@ class AtlasTests(unittest.TestCase):
                         else "Pre-modern" if year < 1789 else "Modern")
             self.assertEqual(row.era, expected, row.name)
 
+    def articles(self, app):
+        return [t.proto.body for t in app.get("html") if "<article " in t.proto.body]
+
+    def test_all_articles(self):
+        stories = json.loads(Path("stories.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(stories), set(self.wars.name))
+        app = AppTest.from_file("app.py", default_timeout=30).run()
+        for name, story in stories.items():
+            with self.subTest(name=name):
+                app.button(key=name).click().run()
+                self.assertFalse(app.exception)
+                article, = self.articles(app)
+                self.assertIn(f"<h2>{escape(name)}</h2>", article)
+                for key in ("background", "trigger", "course", "legacy"):
+                    self.assertTrue(story[key].strip())
+                    self.assertIn(escape(story[key]), article)
+                self.assertTrue(story["sources"])
+                for url in story["sources"].values():
+                    self.assertTrue(url.startswith("https://"))
+                    self.assertIn(f'href="{escape(url)}"', article)
+
     def test_filters_and_story_selection(self):
         app = AppTest.from_file("app.py", default_timeout=30).run()
         self.assertFalse(app.exception)
@@ -40,14 +64,14 @@ class AtlasTests(unittest.TestCase):
                         if place in ("All continents", row.continent)
                         and era in ("All eras", row.era)
                     ]
-                    # AppTest walks each column top to bottom. The page fills rows.
-                    column_order = expected[::3] + expected[1::3] + expected[2::3]
-                    self.assertEqual([button.key for button in app.button], column_order)
+                    self.assertEqual([button.key for button in app.button], expected)
                     if not expected:
                         self.assertTrue(app.info)
-                        self.assertFalse(app.header)
+                        self.assertFalse(self.articles(app))
                         continue
-                    self.assertIn(app.header[0].value, expected)
+                    article, = self.articles(app)
+                    self.assertIn(app.session_state.selected, expected)
+                    self.assertIn(escape(app.session_state.selected), article)
                     app.button(key=expected[-1]).click().run()
                     self.assertFalse(app.exception)
-                    self.assertEqual(app.header[0].value, expected[-1])
+                    self.assertIn(f"<h2>{escape(expected[-1])}</h2>", self.articles(app)[0])

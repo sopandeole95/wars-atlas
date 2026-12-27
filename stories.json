@@ -1,0 +1,366 @@
+{
+  "Peloponnesian War": {
+    "background": "After the Persian invasions, Athens turned a naval alliance into an empire. Allies paid tribute and found it difficult to leave. Sparta led a rival coalition whose members increasingly feared that Athens could dictate the terms of trade and security across Greece.",
+    "trigger": "Athens backed Corcyra against Corinth and besieged Potidaea, a Corinthian colony. Corinth pressed Sparta to act. In 431 BCE, Theban troops entered Plataea, an Athenian ally. Sparta then invaded Attica. Several cities had helped bring about the break.",
+    "course": "Pericles drew people inside Athens’ walls and relied on supplies by sea. An epidemic swept the crowded city and killed him. A peace in 421 proved fragile. In 415 Athens sent an expedition to Sicily, where Syracuse and its allies destroyed the force. Persian money later helped Sparta build a fleet capable of challenging Athens.",
+    "legacy": "Sparta installed a narrow oligarchy remembered as the Thirty Tyrants. Athenians restored democracy within a year, but the city could no longer command its former empire. Sparta soon faced resistance from its own former allies.",
+    "sources": {
+      "World History Encyclopedia": "https://www.worldhistory.org/Peloponnesian_War/"
+    }
+  },
+  "First Punic War": {
+    "background": "The narrow strait between Italy and Sicily put Messana within sight of Roman territory. Carthage already held much of western Sicily. Control of the crossing mattered to merchants and to anyone moving an army between the island and mainland.",
+    "trigger": "The Mamertines, mercenaries who had seized Messana, appealed for outside help when Syracuse threatened them. Carthage sent a garrison. A faction then turned to Rome, and in 264 BCE a Roman army crossed the strait and fought the forces surrounding the city.",
+    "course": "Syracuse changed sides. As Rome advanced, Carthage kept its coastal strongholds supplied by sea. Rome built fleets and used boarding bridges to bring infantry fighting onto ships. A Roman invasion of North Africa failed, and storms destroyed entire fleets. After years of stalemate, wealthy Romans financed another fleet to intercept supplies bound for Sicily.",
+    "legacy": "Sicily became Rome’s first overseas province. Carthage struggled to pay returning soldiers and faced a revolt. Its leaders looked to Iberia for revenue and recruits, drawing the rivals into another confrontation.",
+    "sources": {
+      "World History Encyclopedia": "https://www.worldhistory.org/First_Punic_War/"
+    }
+  },
+  "Second Punic War": {
+    "background": "Defeat in Sicily had cost Carthage territory and money. The family of Hamilcar Barca built a new base of power in Iberia. Rome made agreements there too, including a relationship with Saguntum, south of the Ebro River.",
+    "trigger": "Hannibal besieged and captured Saguntum in 219 BCE. The two powers disagreed over what their earlier agreements protected. Rome demanded that Carthage hand him over and declared war in 218 when Carthage refused.",
+    "course": "Hannibal marched through Gaul and across the Alps. He encircled a much larger Roman army at Cannae in 216, hoping Rome’s allies would desert it. Some did, but enough remained loyal for Rome to raise fresh armies. Rome avoided another decisive encounter, fought for control of Iberia and sent Scipio to Africa. Carthage recalled Hannibal to defend its homeland.",
+    "legacy": "The peace required Carthage to seek Roman permission to wage war abroad or in Africa. That restriction became especially dangerous when neighboring Numidia pressed claims against Carthaginian land.",
+    "sources": {
+      "World History Encyclopedia": "https://www.worldhistory.org/Second_Punic_War/"
+    }
+  },
+  "Third Punic War": {
+    "background": "Carthage had recovered commercially but faced repeated encroachments by the Numidian king Masinissa. Its treaty with Rome limited its right to fight back. Roman politicians disagreed over whether a prosperous Carthage still posed a threat.",
+    "trigger": "When Carthage sent an army against Numidia without permission, Rome treated the move as a treaty breach. In 149 BCE Rome sent troops to Africa. Carthage surrendered hostages and weapons, then refused a further demand that its population abandon the coastal city and resettle inland.",
+    "course": "Residents turned workshops into arms factories and defended the walls. Early Roman assaults failed. Scipio Aemilianus tightened the blockade, cutting the city off from food and reinforcements. The defenders dug a new opening to the harbor, but they could not break the siege. Roman soldiers finally fought their way through the streets to the citadel.",
+    "legacy": "Rome organized the conquered district as the province of Africa. Later Roman settlers built a new Carthage on the site. The Roman city became a major commercial center in its own right.",
+    "sources": {
+      "World History Encyclopedia": "https://www.worldhistory.org/Third_Punic_War/"
+    }
+  },
+  "First Jewish–Roman War": {
+    "background": "Roman governors ruled a deeply divided Judaea. Taxes, land disputes and the conduct of officials fed resentment. Conflict between Jewish and Greek-speaking communities in Caesarea intensified fears that Roman authorities would favor one community over another.",
+    "trigger": "In 66 CE the procurator Gessius Florus took money from the Temple treasury. Protests and violent reprisals followed in Jerusalem. Temple officials stopped sacrifices on the emperor’s behalf, and insurgents attacked Roman positions. Different groups took part without a single command.",
+    "course": "A rebel victory over a Roman expedition encouraged wider resistance. Vespasian retook strongholds in Galilee before civil war in Rome interrupted the campaign. When he became emperor, his son Titus besieged Jerusalem. Rival factions fought inside the walls while civilians faced hunger and disease. Roman troops breached the defenses and burned the Temple in 70.",
+    "legacy": "The loss of the Temple ended its sacrificial rituals and transformed Jewish religious life. Teaching, prayer and local communities took on greater importance over subsequent generations. The victory also helped the new Roman imperial dynasty establish its authority.",
+    "sources": {
+      "Livius · Revolt in Judaea": "https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-3"
+    }
+  },
+  "Gothic War (535–554)": {
+    "background": "The Ostrogothic kings governed Italy from Ravenna while preserving many Roman institutions. In Constantinople, Emperor Justinian saw an opportunity to restore imperial control in the western Mediterranean after his armies defeated the Vandals in North Africa.",
+    "trigger": "The Gothic ruler Theodahad imprisoned his co-ruler Amalasuntha, who had close ties to Constantinople. Her murder in 535 gave Justinian grounds to intervene. He sent Belisarius into Sicily while another imperial army advanced into Dalmatia.",
+    "course": "Belisarius entered Rome in 536, survived a prolonged siege and took Ravenna in 540. The Goths recovered under Totila while Justinian also faced war with Persia and an epidemic. Repeated sieges disrupted food supplies and damaged Rome’s aqueducts. An imperial army under Narses defeated Totila at Taginae in 552 and then overcame his successor Teia.",
+    "legacy": "Justinian reorganized Italy in 554. Two decades of campaigning had left towns depleted and farms neglected. The Lombard invasion in 568 soon divided the peninsula again, although imperial enclaves survived for centuries.",
+    "sources": {
+      "Wikipedia · The Gothic War": "https://en.wikipedia.org/wiki/Gothic_War_%28535%E2%80%93554%29",
+      "World History Encyclopedia · Belisarius": "https://www.worldhistory.org/Belisarius/"
+    }
+  },
+  "First Crusade": {
+    "background": "After losing much of Anatolia to Turkish rulers, Byzantine emperor Alexios I sought military assistance from western Europe. Pilgrimage to Jerusalem, hopes of spiritual reward and opportunities for land or status gave potential recruits different reasons to respond.",
+    "trigger": "Pope Urban II called for an armed expedition at Clermont in 1095. Popular groups set out in 1096, some massacring Jewish communities in the Rhineland. Larger armies led by nobles followed, crossing Byzantine territory under uneasy agreements with Alexios.",
+    "course": "The main force helped restore Nicaea to Byzantine rule and crossed Anatolia. At Antioch, the besiegers gained entry in 1098 and then found themselves besieged by a relief army, which they defeated. By the time they reached Jerusalem, the Egyptian Fatimids had taken the city from Turkish rulers. The crusaders breached its defenses in July 1099.",
+    "legacy": "The new states at Jerusalem, Antioch and Edessa depended on outside reinforcements and negotiated with neighboring powers. Disputes over conquered land strained relations with Byzantium. The fall of Edessa in 1144 prompted a second major crusade.",
+    "sources": {
+      "World History Encyclopedia": "https://www.worldhistory.org/First_Crusade/"
+    }
+  },
+  "Mongol conquest of the Khwarazmian Empire": {
+    "background": "The Mongols and the empire of Shah Muhammad II now shared a frontier in Central Asia. Caravans carried luxury goods, information and diplomatic messages between rulers. The same merchants who promised new revenue could also be suspected of spying.",
+    "trigger": "In 1218 the governor of Otrar detained a caravan trading under Mongol protection and had merchants killed. Accounts differ on the shah’s precise role. When an embassy demanding redress met further violence, Genghis Khan organized an invasion in 1219.",
+    "course": "The shah distributed his forces among fortified cities. Mongol armies approached from several directions, leaving troops to besiege Otrar while others crossed desert routes to Bukhara. Samarkand fell in 1220. The shah fled to an island in the Caspian Sea. His son Jalal al-Din won at Parwan but escaped across the Indus after defeat in 1221.",
+    "legacy": "The campaigns killed or displaced large urban populations and damaged irrigation networks. Jalal al-Din later reestablished power farther west. The atlas dates cover the conquest of the central territories, while resistance continued for another decade.",
+    "sources": {
+      "Encyclopaedia Iranica · Otrār": "https://www.iranicaonline.org/articles/otrar/",
+      "World History Encyclopedia · Mongol rule and trade": "https://www.worldhistory.org/Pax_Mongolica/"
+    }
+  },
+  "Hundred Years’ War": {
+    "background": "English kings held lands in southwestern France as vassals of the French crown. Each side disputed who could exercise final authority there. When the French royal line died out in 1328, Edward III of England also had a claim through his mother.",
+    "trigger": "In 1337 Philip VI of France announced the confiscation of Edward’s duchy of Aquitaine. Edward challenged Philip’s authority and later publicly claimed the French crown. The struggle unfolded in campaigns separated by truces that sometimes lasted years.",
+    "course": "English victories at Crécy and Poitiers forced major concessions. French armies recovered territory before Henry V invaded and won at Agincourt in 1415. A treaty named him heir to France, but he died before taking the throne. In 1429 Joan of Arc helped lift the siege of Orléans. Charles VII rebuilt his forces and used artillery to reduce English strongholds.",
+    "legacy": "Decades of raids devastated rural communities. The French monarchy emerged with more reliable taxes and a standing army. English losses intensified domestic arguments about royal leadership as factions gathered around rival claimants.",
+    "sources": {
+      "World History Encyclopedia": "https://www.worldhistory.org/Hundred_Years%27_War/"
+    }
+  },
+  "Wars of the Roses": {
+    "background": "Henry VI suffered periods of serious illness while England lost its French possessions. Access to royal offices and income depended on who controlled his government. Richard, Duke of York, believed the king’s favorites had excluded him from the influence his rank deserved.",
+    "trigger": "After losing his position as protector when Henry recovered, York marched with allies to confront the royal party at St Albans in 1455. They killed several rivals and took custody of Henry. The struggle developed into an open contest for the crown.",
+    "course": "York died at Wakefield. His son Edward IV won at Towton in 1461, lost power briefly and regained it in 1471. When Edward died, his brother Richard III displaced the young heir. The disappearance of Edward’s sons from public view helped opponents rally around Henry Tudor, who landed in Wales with French support.",
+    "legacy": "Henry VII married Elizabeth of York to link the rival lines. The Tudor succession still faced pretenders. The familiar image of two united camps obscures how often families changed sides or split over local rivalries.",
+    "sources": {
+      "World History Encyclopedia": "https://www.worldhistory.org/Wars_of_the_Roses/"
+    }
+  },
+  "Spanish conquest of the Aztec Empire": {
+    "background": "The Mexica and their partners in the Triple Alliance collected tribute from communities across central Mexico. Independent Tlaxcala had long resisted them. When a Spanish expedition arrived from Cuba, local rulers saw opportunities to renegotiate power and settle old conflicts.",
+    "trigger": "Hernán Cortés landed in 1519 and pushed inland despite an order recalling him. Malintzin, an Indigenous interpreter and adviser, helped negotiate alliances. After fighting the newcomers, Tlaxcalans joined them. In Tenochtitlan the Spaniards seized the ruler Motecuhzoma.",
+    "course": "Spanish troops killed participants at a religious festival in 1520. An uprising drove the Spaniards and their allies out of the city with heavy losses. As smallpox spread, Cortés regrouped in Tlaxcala. Indigenous armies and Spanish forces returned with small warships, cut the aqueduct and closed the causeways. Starvation weakened the defenders before the capture of Cuauhtémoc in August 1521.",
+    "legacy": "Indigenous allies sought privileges for their service, with varying success. Spanish demands for tribute and labor reshaped daily life. Other communities resisted for generations after the capital fell.",
+    "sources": {
+      "World History Encyclopedia · The fall of Tenochtitlan": "https://www.worldhistory.org/article/2028/the-fall-of-tenochtitlan/"
+    }
+  },
+  "Imjin War": {
+    "background": "After unifying much of Japan, Toyotomi Hideyoshi planned to conquer Ming China. The shortest route for his forces ran through Korea, whose Joseon court maintained close diplomatic ties with the Ming and refused Japanese demands for passage.",
+    "trigger": "Hideyoshi sent an invasion fleet to Busan in 1592. Japanese troops captured major towns on the road north, forcing King Seonjo to leave Seoul. The speed of the advance stretched supply lines all the way back to Japan.",
+    "course": "Admiral Yi Sun-sin attacked Japanese shipping while local volunteers harassed forces on land. Ming reinforcements helped retake Pyongyang in 1593. Negotiations broke down and Hideyoshi launched a second invasion in 1597. Yi rallied a badly depleted fleet at Myeongnyang. He died at Noryang during the final Japanese withdrawal in 1598.",
+    "legacy": "Farming communities lost harvests, homes and family members. Japanese armies removed many Korean captives, including skilled potters whose work influenced Japanese ceramics. The enormous cost of intervention also strained Ming finances.",
+    "sources": {
+      "World History Encyclopedia · The invasions of Korea": "https://www.worldhistory.org/article/1398/the-japanese-invasion-of-korea-1592-8-ce/"
+    }
+  },
+  "Thirty Years’ War": {
+    "background": "The Holy Roman Empire contained hundreds of territories with different religious arrangements. Protestant nobles in Bohemia feared that their Catholic Habsburg rulers would withdraw rights of worship. Control over churches became a test of who could make law in the kingdom.",
+    "trigger": "In Prague in May 1618 Protestant nobles threw two royal governors and a secretary from a castle window. The officials survived. The rebels later chose Frederick of the Palatinate as king in place of Ferdinand, turning resistance into a dynastic challenge.",
+    "course": "Imperial forces defeated the rebels at White Mountain in 1620. Denmark and then Sweden intervened to prevent Habsburg dominance. Catholic France eventually joined the fight against the Habsburgs for strategic reasons. Armies took food and money from the districts they crossed. Displacement, hunger and disease accounted for much of the civilian devastation.",
+    "legacy": "The settlements strengthened the rights of territorial rulers within the empire and recognized Dutch independence from Spain. France and Spain continued fighting until 1659. For many communities, rebuilding farms and restoring trade took decades.",
+    "sources": {
+      "World History Encyclopedia": "https://www.worldhistory.org/Thirty_Years%27_War/"
+    }
+  },
+  "English Civil Wars": {
+    "background": "Charles I governed without Parliament for eleven years and raised money through disputed levies. His attempt to impose religious changes in Scotland sparked a rebellion. Paying for war forced him to recall Parliament, whose members demanded limits on royal power.",
+    "trigger": "An uprising in Ireland made control of the army an urgent question. Charles tried to arrest five MPs in January 1642. Both sides gathered troops, and Charles raised his standard at Nottingham in August. Towns and families divided over whom to obey.",
+    "course": "Scottish allies helped Parliament win at Marston Moor. Parliament reorganized its forces into the New Model Army and defeated Charles at Naseby in 1645. Negotiations failed when the captured king sought help for another war. Army leaders removed MPs who still favored a settlement. The remaining Parliament put Charles on trial.",
+    "legacy": "England became a republic and later a protectorate under Oliver Cromwell. Campaigns in Ireland and Scotland extended military rule and dispossession. The monarchy returned in 1660, leaving the balance between crown and Parliament contested.",
+    "sources": {
+      "World History Encyclopedia": "https://www.worldhistory.org/English_Civil_Wars/"
+    }
+  },
+  "Jacobite rising of 1745": {
+    "background": "In 1688 James VII of Scotland and II of England lost his kingdoms. Parliament eventually settled the succession on the Protestant Hanoverians. Supporters of the exiled Stuarts drew on dynastic loyalty, religious convictions and, for some Scots, opposition to the 1707 Union. Scots fought on both sides.",
+    "trigger": "With British troops committed to war in Europe, James’s grandson Charles Edward Stuart sailed from France with a handful of companions. At Glenfinnan in August 1745 he raised his father’s standard and gathered Highland supporters despite the absence of a large French army.",
+    "course": "The Jacobites occupied Edinburgh and routed a government army at Prestonpans. At Derby their commanders debated whether to march on London. Expected reinforcements had failed to appear, and they voted to retreat. A victory at Falkirk could not reverse shortages of food and money. A failed night march left many men exhausted before Culloden.",
+    "legacy": "Government forces pursued fugitives and punished communities suspected of helping them. Parliament restricted Highland dress for many men and abolished hereditary jurisdictions that had sustained chiefly power. The consequences reached far beyond the battlefield.",
+    "sources": {
+      "National Library of Scotland · Jacobite timeline": "https://www.nls.uk/collections/stories/scottish-history/jacobites-timeline/",
+      "National Trust for Scotland · Culloden": "https://www.nts.org.uk/visit/places/culloden"
+    }
+  },
+  "Seven Years’ War": {
+    "background": "Britain and France claimed overlapping territory in the Ohio Valley, where Indigenous nations pursued their own alliances and land claims. In Europe Austria sought to recover Silesia from Prussia. New diplomatic alignments joined these separate disputes.",
+    "trigger": "In 1754 a Virginia force under George Washington and Indigenous allies attacked a French detachment at Jumonville Glen. Fighting spread in North America. Britain and France formally went to war in 1756, and Frederick II of Prussia invaded Saxony that August, opening the main continental campaign.",
+    "course": "British naval strength made it harder for France to reinforce colonies. British forces took Quebec in 1759 and Montreal in 1760. In India the East India Company expanded its power in Bengal. In Europe Prussia survived near defeat when a change of ruler took Russia out of the war against it.",
+    "legacy": "Britain inherited a large debt and the cost of defending new territories. Attempts to collect more revenue from colonists helped provoke resistance. Indigenous nations contested British expansion into lands European powers claimed to have exchanged.",
+    "sources": {
+      "US Office of the Historian · Ohio Valley incidents": "https://history.state.gov/milestones/1750-1775/incidents",
+      "Plains of Abraham · The battles for Quebec": "https://www.plainsofabraham.ca/history-and-heritage/history-of-the-park/1759-1760-the-battles"
+    }
+  },
+  "American Revolutionary War": {
+    "background": "After the Seven Years’ War, Britain sought colonial revenue to pay for defense. Colonists who lacked elected representatives at Westminster disputed Parliament’s authority to tax them. Resistance hardened after Parliament punished Massachusetts for the destruction of tea in Boston Harbor.",
+    "trigger": "In April 1775 British regulars marched to seize military stores at Concord. Militia assembled at Lexington, where a shot rang out. Witnesses disagreed about who fired first. Fighting at Concord and attacks along the British retreat turned the confrontation into a sustained siege of Boston.",
+    "course": "Congress appointed George Washington to command the army and declared independence in 1776. An American victory at Saratoga helped secure a French alliance. Fighting spread through the South, where local loyalties divided communities. At Yorktown in 1781 French ships blocked evacuation while Washington and Rochambeau closed in on Cornwallis.",
+    "legacy": "Britain ceded claims over extensive Indigenous lands without consulting their inhabitants. Many Loyalists left. Enslaved people had sought freedom with both armies, yet slavery survived in the new republic and expanded in parts of it.",
+    "sources": {
+      "American Battlefield Trust · American Revolution": "https://www.battlefields.org/learn/articles/american-revolution-faqs"
+    }
+  },
+  "Haitian Revolution": {
+    "background": "Saint-Domingue, on the western side of Hispaniola, produced enormous quantities of sugar and coffee through enslaved labor. Plantation owners contested French commercial rules. Free people of color, some themselves slaveholders, demanded political equality. The French Revolution raised a question with different stakes for each group. Who could claim the rights of a citizen?",
+    "trigger": "In August 1791 enslaved workers in the northern plain organized a mass revolt, burning plantations and attacking the system that held them in bondage. Leaders included Boukman and Jean-François. The uprising had many organizers, and independence was not yet a shared goal.",
+    "course": "Spain and Britain intervened as France fought in Europe. French commissioners proclaimed emancipation locally in 1793, and the French Convention abolished slavery in the colonies in 1794. Toussaint Louverture joined the French side and eventually governed much of the island. Napoleon sent an expedition under Leclerc in 1802 to restore control. French troops deported Louverture, who died in prison. News that France had restored slavery in Guadeloupe strengthened resistance. Yellow fever ravaged the expedition while Jean-Jacques Dessalines and other commanders united against it.",
+    "legacy": "Haiti became the first independent state founded by a successful uprising of enslaved people. Independence secured emancipation, but farmers and military leaders continued to struggle over who controlled land and labor. In 1825 France demanded a large indemnity in return for recognition. Borrowing to meet those demands burdened Haitian finances for generations.",
+    "sources": {
+      "US Office of the Historian · The Haitian Revolution": "https://history.state.gov/milestones/1784-1800/haitian-rev",
+      "Library of Congress · Women in the Haitian Revolution": "https://guides.loc.gov/women-in-the-french-revolution/women-haitian-revolution",
+      "United Nations · The cost of independence": "https://caribbean.un.org/en/293392-how-haiti-paid-its-freedom-%E2%80%93-twice-over"
+    }
+  },
+  "Napoleonic Wars": {
+    "background": "The Peace of Amiens briefly halted war between Britain and France. Britain worried about French expansion in Europe, while Napoleon protested Britain’s continued occupation of Malta. Neither side trusted the other to honor the settlement.",
+    "trigger": "Britain declared war in May 1803 after negotiations failed. Napoleon assembled forces for a possible invasion across the Channel. Austria and Russia joined Britain in a coalition in 1805, drawing the French army east.",
+    "course": "Britain won at sea at Trafalgar, while Napoleon defeated Austria and Russia at Austerlitz. He tried to isolate Britain by cutting off continental trade. Intervention in Spain provoked prolonged resistance. In 1812 Napoleon invaded Russia and lost much of his army to battle, hunger, disease and cold. Defeat at Leipzig opened the road to Paris. He abdicated in 1814, then returned from Elba in 1815.",
+    "legacy": "The Congress of Vienna redrew borders and built a system of consultation among major powers. French legal and administrative reforms survived in many territories even where rulers displaced by Napoleon returned.",
+    "sources": {
+      "National Army Museum · Waterloo": "https://www.nam.ac.uk/explore/battle-waterloo",
+      "Oxford Reference · The Napoleonic Wars": "https://academic.oup.com/reference/62399/reference-article-abstract/555386518"
+    }
+  },
+  "War of 1812": {
+    "background": "Britain restricted neutral trade during its war with Napoleon. British sailors boarded American ships and forced men they considered British subjects into naval service. On the frontier, US settlers sought Indigenous land and blamed Britain for supporting resistance led by Tecumseh and others.",
+    "trigger": "President James Madison asked Congress to consider Britain’s actions. Congress voted for war in June 1812, narrowly and over strong regional opposition. Britain had just moved to repeal important trade restrictions, but news traveled too slowly to prevent the declaration.",
+    "course": "US invasions of Canada faltered. Victory on Lake Erie helped US forces retake Detroit and advance into Upper Canada, where Tecumseh died at the Thames. British troops burned public buildings in Washington in 1814 but failed to take Baltimore. The Battle of New Orleans occurred after negotiators signed peace and before ratification.",
+    "legacy": "The peace left maritime grievances largely unaddressed. The end of the Napoleonic Wars reduced the pressure behind impressment. The collapse of Tecumseh’s coalition made it easier for the United States to displace Indigenous communities in the Midwest.",
+    "sources": {
+      "US Office of the Historian": "https://history.state.gov/milestones/1801-1829/war-of-1812"
+    }
+  },
+  "First Opium War": {
+    "background": "British merchants bought tea, silk and porcelain from China. To offset payments in silver, traders shipped opium grown in British India to China despite Qing prohibitions. Addiction and the outflow of silver intensified debate at the imperial court.",
+    "trigger": "The Daoguang emperor sent Lin Zexu to suppress the trade. In 1839 Lin compelled foreign merchants at Canton to surrender their opium and destroyed it at Humen. Naval clashes followed. Britain chose to send an expedition to demand compensation and wider commercial access.",
+    "course": "British warships could bypass coastal defenses and attack ports far apart. Their shallow-draft steamers operated in rivers where sailing vessels struggled. After fighting around Canton, British commanders moved up the coast and entered the Yangtze. The capture of Zhenjiang put the Grand Canal supply route at risk and brought negotiators to Nanjing.",
+    "legacy": "China also had to pay an indemnity. Supplementary agreements limited Chinese jurisdiction over British subjects. The settlement left the status of opium unresolved, and conflict over trade and diplomatic access returned in the 1850s.",
+    "sources": {
+      "National Army Museum": "https://www.nam.ac.uk/explore/first-china-war-1839-1842"
+    }
+  },
+  "Northern War": {
+    "background": "After the Treaty of Waitangi, the transfer of the capital to Auckland and new customs arrangements hurt trade in the Bay of Islands. For Hōne Heke, the British flag above Kororāreka came to represent a challenge to the authority of Māori leaders.",
+    "trigger": "Heke and his supporters repeatedly cut down the flagstaff from 1844. In March 1845 Heke, Kawiti and their allies attacked Kororāreka. The garrison and residents evacuated. Tāmati Wāka Nene and other Ngāpuhi leaders opposed Heke and fought alongside the Crown for their own reasons.",
+    "course": "British troops encountered fortified pā designed to withstand artillery. At Ōhaeawai an assault against concealed firing positions resulted in heavy casualties. At Ruapekapeka, underground shelters protected defenders during a long bombardment. British and allied forces entered the pā in January 1846, but fighting continued in the bush beyond it.",
+    "legacy": "Governor George Grey accepted peace without the large land confiscations that marked later wars. The flagstaff stayed down for years. Control over a particular fort had proved a poor measure of the Crown’s ability to impose authority.",
+    "sources": {
+      "NZ History · The Northern War": "https://nzhistory.govt.nz/war/northern-war"
+    }
+  },
+  "Crimean War": {
+    "background": "Russia sought greater influence over the weakening Ottoman Empire. A dispute involving Catholic and Orthodox rights at Christian holy places grew into a struggle over Russia’s claim to protect Orthodox Ottoman subjects. Britain and France feared a shift in power around the Black Sea.",
+    "trigger": "Russian troops occupied Moldavia and Wallachia in 1853 after the sultan rejected Russian demands. The Ottoman government declared war that autumn. Russia’s destruction of an Ottoman squadron at Sinop helped bring Britain and France into the war in March 1854.",
+    "course": "The allies landed in Crimea and defeated Russian forces at the Alma. They then settled into a siege of Sevastopol. Supply failures, exposure and infection killed many soldiers through the winter. After French troops captured the Malakhov stronghold in September 1855, Russian forces evacuated the southern part of the city.",
+    "legacy": "Newspaper reports and photographs brought conditions at the front to distant audiences. Public criticism encouraged reforms in nursing, sanitation and military administration. Russia’s defeat also increased pressure for domestic reforms under Alexander II.",
+    "sources": {
+      "National Army Museum": "https://www.nam.ac.uk/explore/crimean-war"
+    }
+  },
+  "American Civil War": {
+    "background": "The expansion of slavery into western territories repeatedly divided the United States. Abraham Lincoln won the 1860 election on a platform opposing its extension. Slaveholding leaders in the Deep South saw the loss of political power as a threat to slavery’s survival.",
+    "trigger": "South Carolina seceded in December 1860 and six more states followed before Lincoln took office. The new Confederacy demanded the surrender of Fort Sumter in Charleston Harbor. Confederate batteries opened fire in April 1861 as Lincoln attempted to resupply the fort. Four more states joined the Confederacy.",
+    "course": "Enslaved people escaped to Union lines, forcing the army to confront slavery directly. Lincoln’s Emancipation Proclamation took effect in 1863 and authorized Black enlistment. Union victories at Gettysburg and Vicksburg checked Lee’s invasion and secured the Mississippi. Grant pressed toward Richmond while Sherman captured Atlanta and marched to the coast.",
+    "legacy": "Reconstruction brought constitutional guarantees of citizenship and voting rights for Black men. White supremacist violence and the withdrawal of federal protection undermined those gains. Freedom left major struggles over land, work and political participation unresolved.",
+    "sources": {
+      "US National Park Service · Causes of the Civil War": "https://www.nps.gov/civilwar/causes.htm"
+    }
+  },
+  "Waikato War": {
+    "background": "The Māori King movement, or Kīngitanga, sought to unite communities, protect land and exercise independent authority. Governor George Grey viewed that authority as a challenge to colonial government. Settlers pressed for access to fertile land south of Auckland.",
+    "trigger": "Grey demanded that Māori living near Auckland swear allegiance and surrender weapons or leave. On 12 July 1863 Lieutenant-General Duncan Cameron sent British troops across the Mangatāwhiri, a boundary the Kīngitanga had warned them against crossing. The government claimed Auckland was threatened.",
+    "course": "River transport allowed the invading army to bypass strong defenses at Meremere. British troops captured Rangiriri after heavy fighting and occupied the royal settlement at Ngāruawāhia. At Ōrākau in 1864 defenders endured a siege with little water. Many were killed trying to escape through British lines.",
+    "legacy": "Confiscations deprived communities of farms, settlements and sources of income. Kīngitanga survived in territory beyond effective Crown control. In 1995 the Crown formally apologized to Waikato–Tainui as part of a settlement addressing the invasion and confiscations.",
+    "sources": {
+      "Te Ara · Waikato War": "https://teara.govt.nz/en/interactive/36913/waikato-war"
+    }
+  },
+  "War of the Triple Alliance": {
+    "background": "Landlocked Paraguay depended on rivers crossing its neighbors’ territory. President Francisco Solano López feared that political change in Uruguay would strengthen Brazil and Argentina at Paraguay’s expense. In Uruguay rival parties fought for power with help from abroad.",
+    "trigger": "Brazil intervened in Uruguay in 1864 on the side of the Colorados. López seized a Brazilian ship and invaded Mato Grosso. When Argentina refused passage for Paraguayan soldiers, he attacked Corrientes in 1865. Argentina joined Brazil and the new Uruguayan government in a formal alliance.",
+    "course": "The Brazilian naval victory at Riachuelo limited Paraguayan movement on the rivers. Allied armies invaded Paraguay but suffered heavy losses at Curupayty. The fortress of Humaitá held up their advance until 1868. Even after the allies entered the capital, López withdrew inland and continued to conscript an increasingly young population.",
+    "legacy": "Hunger and disease killed many people far from the front. Estimates of the population loss differ widely because prewar counts are uncertain. Occupation, debt and the sale of public land shaped Paraguay’s recovery for decades.",
+    "sources": {
+      "Encyclopedia.com · War of the Triple Alliance": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/triple-alliance-war",
+      "Secretaría Nacional de Cultura, Paraguay · Spanish": "https://cultura.gov.py/2011/05/la-guerra-de-la-triple-alianza-1864-70/"
+    }
+  },
+  "Anglo-Zulu War": {
+    "background": "British officials hoped to bring southern Africa under a federation they would direct. The independent Zulu kingdom under Cetshwayo had a powerful army and bordered British Natal. Disputes over the frontier gave High Commissioner Bartle Frere an opportunity to press for change.",
+    "trigger": "In December 1878 Frere delivered an ultimatum requiring sweeping changes to Zulu military organization and royal power. When the deadline passed, Lord Chelmsford led British columns into Zululand in January 1879. Cetshwayo ordered his forces to defend the kingdom.",
+    "course": "At Isandlwana a Zulu army enveloped and destroyed much of the British camp. A smaller British garrison held out at Rorke’s Drift later that day. Reinforcements allowed Chelmsford to invade again, using tightly defended formations and concentrated artillery and rifle fire at Ulundi in July.",
+    "legacy": "Britain divided the kingdom among appointed chiefs. Rivalries and civil conflict followed. Even the partial restoration of Cetshwayo failed to reunite the kingdom, and Britain annexed Zululand in 1887.",
+    "sources": {
+      "National Army Museum": "https://www.nam.ac.uk/explore/zulu-war"
+    }
+  },
+  "War of the Pacific": {
+    "background": "The Atacama coast held valuable nitrate deposits used in fertilizer and explosives. Much of the investment and labor in Bolivia’s coastal province came from Chile. An 1874 treaty fixed the boundary and restricted new taxes on Chilean enterprises for 25 years.",
+    "trigger": "Bolivia imposed a new tax on a nitrate company in 1878. When it moved to auction the company’s property, Chile landed troops at Antofagasta in February 1879. Peru had a defensive treaty with Bolivia. After unsuccessful mediation, Chile declared war on both countries in April.",
+    "course": "Ships carried troops and supplies along a coast where desert travel was difficult. The Peruvian ironclad Huáscar disrupted Chilean transport until its capture at Angamos. Chile then took the nitrate provinces and occupied Lima in 1881. Peruvian resistance continued in the highlands until 1883.",
+    "legacy": "The Treaty of Ancón settled part of the dispute with Peru. A truce with Bolivia followed in 1884 and a definitive treaty in 1904. Access to the Pacific remained a central issue in Bolivian diplomacy.",
+    "sources": {
+      "Encyclopedia.com · War of the Pacific": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/war-pacific",
+      "Ohio State University · Video": "https://ehistory.osu.edu/videos/war-pacific-1879-1884-chile-vs-peru-bolivia"
+    }
+  },
+  "First Italo-Ethiopian War": {
+    "background": "Italy expanded inland from its Red Sea colony of Eritrea. The 1889 Treaty of Wuchale contained a crucial difference. The Italian text appeared to require Ethiopia to conduct foreign relations through Italy, while the Amharic text gave Emperor Menelik II that option.",
+    "trigger": "Italy announced that Ethiopia was its protectorate. Menelik rejected the claim and repudiated the treaty. Italian troops pushed further into Tigray, and in 1895 Menelik called on regional leaders to mobilize against the advance.",
+    "course": "Ethiopian forces won at Amba Alagi and compelled the Italian garrison at Mekelle to evacuate. Facing dwindling provisions near Adwa, General Oreste Baratieri sent separate columns forward at night. On 1 March 1896 the columns lost contact in difficult terrain. Ethiopian armies, including forces associated with Empress Taytu, concentrated against them in turn.",
+    "legacy": "Ethiopia preserved its diplomatic independence while Italy retained Eritrea. News of Adwa inspired opponents of European colonial rule across Africa and the diaspora. Italy invaded Ethiopia again under Mussolini in 1935.",
+    "sources": {
+      "Wikipedia · First Italo-Ethiopian War": "https://en.wikipedia.org/wiki/First_Italo-Ethiopian_War",
+      "World History Encyclopedia · Depiction of Adwa": "https://www.worldhistory.org/image/14806/battle-of-adwa/"
+    }
+  },
+  "Spanish–American War": {
+    "background": "Cubans had fought Spanish colonial rule for decades. The independence campaign that began in 1895 and Spain’s forced relocation of rural civilians drew US attention. American humanitarian concerns mixed with commercial interests and ambitions for greater influence overseas.",
+    "trigger": "The US battleship Maine exploded in Havana Harbor in February 1898. Its destruction fueled demands for intervention despite the absence of proof that Spain had attacked it. Congress authorized force in April, and a US blockade and declarations of war followed.",
+    "course": "Commodore George Dewey destroyed a Spanish squadron in Manila Bay. In Cuba, insurgents helped US troops advancing on Santiago. After fighting on the surrounding heights, Spain’s fleet attempted to escape the harbor and was destroyed. An armistice in August preceded negotiations in Paris.",
+    "legacy": "The United States occupied Cuba before formal independence in 1902 and retained substantial powers of intervention. In the Philippines, revolutionaries who had declared independence resisted US rule, leading to a new war in 1899.",
+    "sources": {
+      "US Office of the Historian": "https://history.state.gov/milestones/1866-1898/spanish-american-war"
+    }
+  },
+  "Second Boer War": {
+    "background": "Gold discoveries in the Transvaal attracted migrants and gave the South African Republic new economic power. Britain wanted greater control over the region. President Paul Kruger feared that granting voting rights to the largely foreign mining population would undermine Boer independence.",
+    "trigger": "Negotiations over voting rights failed as Britain sent reinforcements. In October 1899 the Transvaal government demanded that Britain withdraw troops from the frontier. When the ultimatum expired, Boer forces crossed into British territory and besieged towns including Ladysmith.",
+    "course": "Britain brought in troops from across the empire, broke the sieges and occupied Bloemfontein and Pretoria. Boer commandos dispersed and struck railways and isolated units. British forces destroyed farms and confined displaced people in camps. Disease and inadequate provisions killed thousands in separate camps for Boer and Black African civilians.",
+    "legacy": "Peace brought promises of eventual self-government for the former republics. Black South Africans who had served both sides gained little political protection. The Union of South Africa in 1910 consolidated power under a white minority.",
+    "sources": {
+      "National Army Museum": "https://www.nam.ac.uk/explore/boer-war"
+    }
+  },
+  "Russo-Japanese War": {
+    "background": "Japan wanted a dominant position in Korea. Russia was extending railways through Manchuria and had leased Port Arthur, a naval base with access to open water in winter. Continued Russian occupation after the Boxer uprising heightened Japanese fears of encirclement.",
+    "trigger": "Negotiations over recognition of each power’s interests stalled. Japan broke diplomatic relations and sent torpedo boats against Russian ships at Port Arthur on the night of 8–9 February 1904, before issuing its formal declaration of war.",
+    "course": "Japanese armies advanced through Korea and besieged Port Arthur, which surrendered in January 1905. Russia struggled to supply its army over the long rail route from Europe. After Japan took Mukden, Admiral Tōgō intercepted the Russian Baltic Fleet at Tsushima and destroyed much of it. Both governments faced pressure to negotiate.",
+    "legacy": "US President Theodore Roosevelt mediated the peace. Riots broke out in Japan over the absence of an indemnity. Defeat intensified political upheaval in Russia. Japan imposed a protectorate on Korea in 1905 and annexed it in 1910.",
+    "sources": {
+      "US Office of the Historian · Treaty of Portsmouth": "https://history.state.gov/milestones/1899-1913/portsmouth-treaty"
+    }
+  },
+  "World War I": {
+    "background": "Austria-Hungary feared that South Slav nationalism would undermine its multinational empire. Serbia had grown stronger in the Balkan Wars. Rival alliances, arms competition and rigid mobilization plans made governments fear that any delay would benefit their opponents.",
+    "trigger": "On 28 June 1914 Gavrilo Princip, a Bosnian Serb nationalist, assassinated Franz Ferdinand and his wife Sophie in Sarajevo. With German backing, Austria-Hungary issued an ultimatum and declared war on Serbia on 28 July. Russian mobilization, German declarations of war and Germany’s invasion of neutral Belgium drew in further powers, including Britain.",
+    "course": "The German advance stalled at the Marne. Trench warfare dominated the western front while armies also fought across eastern Europe, Africa and the Ottoman Empire. Blockade and submarine warfare brought the struggle to sea. The US entered in 1917. Revolutionary Russia withdrew, but Germany’s 1918 offensives failed to secure victory before Allied counterattacks.",
+    "legacy": "Four empires collapsed. Peace treaties created states and borders across Europe and mandates in former Ottoman territory. Bereavement, disability, displacement and arguments over reparations shaped politics for years after the armistices.",
+    "sources": {
+      "National Army Museum · The outbreak of war": "https://www.nam.ac.uk/explore/to-arms-1914"
+    }
+  },
+  "Chaco War": {
+    "background": "Bolivia and Paraguay claimed overlapping territory in the sparsely mapped Chaco Boreal. Bolivia sought a secure route to the Atlantic through the Paraguay River after losing its Pacific coast. Paraguay feared a rival military presence near its main transport artery. Indigenous communities already lived across the disputed land.",
+    "trigger": "Both states built small forts near scarce water sources. In June 1932 Bolivian troops seized a Paraguayan position at Lake Pitiantuta. Paraguay retook it, Bolivia retaliated elsewhere and a series of clashes grew into open war.",
+    "course": "Paraguay’s capture of Boquerón showed how quickly an isolated garrison could run out of water. Bolivian supplies traveled long distances from the highlands. Paraguay could use the river and railways to bring forces closer to the front. Paraguayan advances eventually slowed near the Andean foothills, where Bolivia’s supply lines shortened.",
+    "legacy": "Bolivia obtained access to the Paraguay River while Paraguay retained most of the Chaco Boreal. Both countries faced veterans’ demands for change. New military roads and settlements transformed Indigenous territories that the rival states had treated as available for occupation.",
+    "sources": {
+      "Secretaría Nacional de Cultura, Paraguay · Spanish": "https://cultura.gov.py/2011/05/la-guerra-del-chaco-1932-1935/",
+      "EBSCO · Chaco War": "https://www.ebsco.com/research-starters/history/chaco-war/"
+    }
+  },
+  "World War II": {
+    "background": "Nazi Germany sought territorial expansion and a racial empire. Japan had occupied Manchuria in 1931 and opened a wider war in China in 1937. Italy invaded Ethiopia in 1935. International efforts to restrain these aggressions failed. The atlas uses the outbreak of the European war for its starting date.",
+    "trigger": "Germany invaded Poland on 1 September 1939 after agreeing with the Soviet Union to divide spheres of influence in eastern Europe. Britain and France declared war on Germany two days later. Soviet forces entered eastern Poland on 17 September.",
+    "course": "Germany conquered much of western Europe before invading the Soviet Union in 1941. Japan’s attacks on Pearl Harbor and across Southeast Asia that December brought the United States into the war. Midway, El Alamein and Stalingrad shifted momentum on different fronts. Allied forces landed in Normandy while Soviet armies advanced from the east. In August 1945 the US dropped atomic bombs on Hiroshima and Nagasaki and the Soviet Union entered the war against Japan.",
+    "legacy": "Nazi Germany and its collaborators murdered six million Jews in the Holocaust and killed millions of other victims. Survivors faced destroyed homes and displacement. The United Nations emerged, European colonial rule weakened and competition between the US and Soviet Union hardened into the Cold War.",
+    "sources": {
+      "US Holocaust Memorial Museum · World War II timeline": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates"
+    }
+  },
+  "Korean War": {
+    "background": "Japan’s surrender ended its colonial rule in Korea in 1945. Soviet and US forces accepted surrender on opposite sides of the 38th parallel. Rival governments formed in 1948, each claiming authority over the whole peninsula. Repression and border fighting preceded open war.",
+    "trigger": "On 25 June 1950 North Korean forces under Kim Il Sung invaded South Korea with Soviet backing. Seoul fell within days. The UN Security Council called for assistance to the South while the Soviet delegation was boycotting the council.",
+    "course": "South Korean and UN forces held a perimeter around Busan. A landing at Incheon cut North Korean communications, and UN forces advanced toward the Chinese border. China intervened in force, driving them south. By 1951 the front stabilized near the original dividing line. Disagreement over whether prisoners could refuse repatriation prolonged negotiations.",
+    "legacy": "The armistice stopped large-scale fighting but left families separated across a heavily fortified frontier. Bombing, massacres and repeated changes of control had devastated civilian communities. The two states rebuilt under rival political systems and military alliances.",
+    "sources": {
+      "National Army Museum": "https://www.nam.ac.uk/explore/korean-war"
+    }
+  },
+  "Algerian War": {
+    "background": "France had conquered Algeria beginning in 1830. European settlers held disproportionate political power and land, while most Muslim Algerians lived under unequal arrangements. Violent repression around Sétif and Guelma in 1945 convinced many nationalists that reform offered little prospect of independence.",
+    "trigger": "On 1 November 1954 the National Liberation Front, or FLN, launched coordinated attacks on French authority and called for an independent Algerian state. France regarded Algeria as part of its national territory and sent increasing numbers of troops.",
+    "course": "The FLN organized rural resistance and bombings in cities, including attacks on civilians. French forces used torture and disappearances to dismantle networks during the Battle of Algiers. Mass resettlement uprooted rural communities. The crisis helped bring Charles de Gaulle back to power in 1958. His eventual acceptance of self-determination provoked violent opposition from the Secret Army Organization.",
+    "legacy": "Most European settlers left Algeria. Many Algerians who had served France, known as harkis, faced violent reprisals. The FLN emerged as the dominant political force. Competing memories of the war still shape relations between Algeria and France.",
+    "sources": {
+      "Library of Congress · Algeria country profile (PDF)": "https://tile.loc.gov/storage-services/master/frd/copr/Algeria.pdf#page=4",
+      "US Government Publishing Office · Algeria case study (PDF)": "https://www.govinfo.gov/content/pkg/GOVPUB-D101-PURL-gpo107890/pdf/GOVPUB-D101-PURL-gpo107890.pdf#page=24"
+    }
+  },
+  "Vietnam War": {
+    "background": "The defeat of French colonial forces led to the 1954 Geneva settlement and a temporary division of Vietnam. Nationwide elections envisaged for 1956 never took place. The communist government in Hanoi sought reunification under its leadership. The US backed a separate anti-communist government in the South.",
+    "trigger": "There was no single declaration. The 1955 date marks the establishment of the Republic of Vietnam under Ngô Đình Diệm. His government repressed opponents. Southern insurgents took up arms, and Hanoi authorized a broader armed struggle in 1959. The National Liberation Front formed the following year.",
+    "course": "The disputed second Gulf of Tonkin incident in 1964 helped secure broad US congressional authorization. US ground forces arrived in large numbers in 1965. The 1968 Tet Offensive cost communist forces heavily but weakened American confidence in official claims of progress. Fighting and bombing extended into Laos and Cambodia. The Paris agreements of 1973 failed to end fighting between Vietnamese forces.",
+    "legacy": "Reeducation camps, economic upheaval and persecution drove many to flee. Unexploded ordnance and exposure to chemical defoliants left enduring health and environmental problems. In the United States the war transformed debates about presidential power and military intervention.",
+    "sources": {
+      "US Office of the Historian · Gulf of Tonkin": "https://history.state.gov/milestones/1961-1968/gulf-of-tonkin",
+      "US Office of the Historian · Ending the Vietnam War": "https://history.state.gov/milestones/1969-1976/ending-vietnam"
+    }
+  },
+  "Falklands War": {
+    "background": "Argentina claimed the islands it calls the Malvinas, which Britain had administered since 1833. Britain emphasized the wishes of the islanders, most of whom wanted to remain British. Negotiations stalled as Argentina’s military government faced economic trouble and public opposition.",
+    "trigger": "A confrontation over Argentine scrap merchants on South Georgia heightened tensions. On 2 April 1982 Argentina’s military junta sent troops to take the Falklands, overwhelming the small British garrison. Britain dispatched a naval task force while negotiations continued.",
+    "course": "Britain retook South Georgia. A British submarine sank the Argentine cruiser General Belgrano, and Argentine aircraft struck HMS Sheffield. British troops landed at San Carlos under air attack in May. After fighting at Goose Green, they crossed East Falkland and captured high ground overlooking Stanley. The Argentine commander surrendered on 14 June.",
+    "legacy": "Defeat discredited Argentina’s military leadership and helped bring a return to civilian government in 1983. Britain expanded the islands’ defenses and granted islanders full British citizenship. Veterans and bereaved families on both sides continued to live with the consequences.",
+    "sources": {
+      "National Army Museum": "https://www.nam.ac.uk/explore/british-army-and-falklands-war"
+    }
+  }
+}
